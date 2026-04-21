@@ -20,6 +20,8 @@ This plugin enables **AltaPay** as the Payment Service Provider (PSP) for storef
 
 - [Services Configuration](#services-configuration)
 
+- [Jobs Configuration](#jobs-configuration)
+
 - [Get MarketPay Payment Status](#get-marketpay-payment-status)
 
 ## Prerequisites
@@ -127,6 +129,17 @@ From the SFCC Business Manager:
 5. Enter the SLAS User and Password and click **Apply** button.
 
   ![slas_credentials](https://github.com/AltaPay/plugin-salesforce/blob/main/docs/headless/slas_credentials.png)
+
+### Services Configuration
+
+From the SFCC Business Manager:
+
+1. Navigate to: **Administration** > **Operations** > **Jobs**
+2. Click on **MarketPayWebhookNotification**.
+3. Click on **JobSteps**.
+4. Click Scope and choose your site.
+5. Then click **Schedule and History**. 
+6. Enable the job and schedule for every 15 mins.
 
 ## Get MarketPay Payment Status
 
