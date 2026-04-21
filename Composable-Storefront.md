@@ -130,7 +130,7 @@ From the SFCC Business Manager:
 
   ![slas_credentials](https://github.com/AltaPay/plugin-salesforce/blob/main/docs/headless/slas_credentials.png)
 
-### Services Configuration
+### Jobs Configuration
 
 From the SFCC Business Manager:
 
