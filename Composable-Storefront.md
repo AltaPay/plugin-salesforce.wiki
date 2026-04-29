@@ -132,14 +132,25 @@ From the SFCC Business Manager:
 
 ### Jobs Configuration
 
+To process notification callback requests, the cartridge provides a custom job step (defined in steptypes.json) with the required logic. The job itself must be configured in Business Manager, where SFCC handles scheduling and execution.
+
 From the SFCC Business Manager:
 
 1. Navigate to: **Administration** > **Operations** > **Jobs**
 2. Click on **MarketPayWebhookNotification**.
+
+    ![jobs_1](https://github.com/AltaPay/plugin-salesforce/blob/main/docs/headless/jobs_1.png)
+
 3. Click on **JobSteps**.
+
+    ![jobs_2](https://github.com/AltaPay/plugin-salesforce/blob/main/docs/headless/jobs_2.png)
+
 4. Click Scope and choose your site.
 5. Then click **Schedule and History**. 
-6. Enable the job and schedule for every 15 mins.
+
+    ![jobs_3](https://github.com/AltaPay/plugin-salesforce/blob/main/docs/headless/jobs_3.png)
+
+6. Enable and schedule the job (mandatory for processing notifications)
 
 ## Get MarketPay Payment Status
 
