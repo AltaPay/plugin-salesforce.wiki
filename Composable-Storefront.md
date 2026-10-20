@@ -123,13 +123,13 @@ From the SFCC Business Manager:
 
 3. Update the URL, replace `https://testgateway.altapaysecure.com` with your gateway URL, and enter Gateway API user and Password and click **Apply** button.
 
-    ![service_credentials](<docs/headless/service_credentials.png>)
+    ![service_credentials](<https://github.com/AltaPay/plugin-salesforce/blob/main/docs/headless/service_credentials.png>)
 
 4. Click on **int.marketpay.slas.credentials**.
 
 5. Enter the SLAS User and Password and click **Apply** button.
 
-    ![slas_credentials](docs/headless/slas_credentials.png)
+    ![slas_credentials](https://github.com/AltaPay/plugin-salesforce/blob/main/docs/headless/slas_credentials.png)
 
 > **Note:**
 > The SLAS client above must be granted the `c_checkoutsession_rw` and `c_paymentstatus_rw` custom scopes in **Administration** > **Site Development** > **Salesforce Commerce API Client Settings**. Grant them only to a private backend client, never to a public storefront client, since anyone holding them can call these endpoints directly.
